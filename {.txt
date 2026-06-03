@@ -1,0 +1,149 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#000;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#111;
+border-bottom:1px solid #d4af37;
+}
+
+.logo h1{
+color:white;
+}
+
+.logo span{
+color:#d4af37;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+}
+
+.btn-whatsapp{
+background:#25D366;
+padding:12px 20px;
+border-radius:8px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+.hero{
+height:90vh;
+background:url('../img/banner.jpg') center/cover;
+display:flex;
+align-items:center;
+padding:0 8%;
+}
+
+.hero h2{
+font-size:4rem;
+color:#d4af37;
+}
+
+.hero p{
+margin:20px 0;
+font-size:1.2rem;
+}
+
+.hero button{
+padding:15px 35px;
+background:#d4af37;
+border:none;
+font-size:18px;
+cursor:pointer;
+}
+
+.categorias{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:80px 8%;
+}
+
+.card{
+background:#111;
+padding:30px;
+border:1px solid #d4af37;
+text-align:center;
+}
+
+.productos{
+padding:80px 8%;
+}
+
+.productos h2{
+text-align:center;
+margin-bottom:40px;
+color:#d4af37;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.producto{
+background:#111;
+padding:20px;
+border-radius:10px;
+text-align:center;
+}
+
+.producto img{
+width:100%;
+}
+
+.producto button{
+margin-top:15px;
+padding:12px;
+width:100%;
+background:#d4af37;
+border:none;
+cursor:pointer;
+}
+
+.beneficios{
+display:flex;
+justify-content:center;
+gap:50px;
+padding:60px;
+background:#111;
+}
+
+.whatsapp-section{
+text-align:center;
+padding:80px;
+}
+
+.whatsapp-section a{
+display:inline-block;
+margin-top:20px;
+background:#25D366;
+padding:15px 30px;
+color:white;
+text-decoration:none;
+border-radius:8px;
+}
+
+footer{
+padding:30px;
+text-align:center;
+background:#111;
+border-top:1px solid #d4af37;
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELITE SNEAKERS</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h1>ELITE <span>SNEAKERS</span></h1>
+    </div>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Hombre</a>
+        <a href="#">Mujer</a>
+        <a href="#">Ofertas</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <a class="btn-whatsapp"
+       href="https://wa.me/593988686204"
+       target="_blank">
+       WhatsApp
+    </a>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>CAMINA CON ESTILO.<br>DESTACA CON ELITE.</h2>
+
+        <p>
+            Los mejores sneakers deportivos
+            para hombre y mujer.
+        </p>
+
+        <button>Comprar Ahora</button>
+    </div>
+</section>
+
+<section class="categorias">
+
+    <div class="card">
+        <h3>Hombre</h3>
+        <p>Sneakers deportivos premium.</p>
+    </div>
+
+    <div class="card">
+        <h3>Mujer</h3>
+        <p>Moda urbana y deportiva.</p>
+    </div>
+
+    <div class="card">
+        <h3>Running</h3>
+        <p>Máximo rendimiento.</p>
+    </div>
+
+    <div class="card">
+        <h3>Lifestyle</h3>
+        <p>Estilo para cada día.</p>
+    </div>
+
+</section>
+
+<section class="productos">
+
+    <h2>Productos Destacados</h2>
+
+    <div class="grid">
+
+        <div class="producto">
+            <img src="img/productos/nike1.jpg">
+            <h3>Nike Air Max</h3>
+            <p>$89.99</p>
+            <button>Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="img/productos/adidas1.jpg">
+            <h3>Adidas Ultraboost</h3>
+            <p>$99.99</p>
+            <button>Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="img/productos/jordan1.jpg">
+            <h3>Jordan Retro</h3>
+            <p>$129.99</p>
+            <button>Agregar al carrito</button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="beneficios">
+
+    <div>
+        <i class="fa-solid fa-truck"></i>
+        <h3>Envíos a Ecuador</h3>
+    </div>
+
+    <div>
+        <i class="fa-solid fa-shield"></i>
+        <h3>Compra Segura</h3>
+    </div>
+
+    <div>
+        <i class="fa-solid fa-star"></i>
+        <h3>Productos Premium</h3>
+    </div>
+
+</section>
+
+<section class="whatsapp-section">
+
+    <h2>¿Necesitas ayuda?</h2>
+
+    <a href="https://wa.me/593988686204"
+       target="_blank">
+       Pedir por WhatsApp
+    </a>
+
+</section>
+
+<footer>
+
+    <h3>ELITE SNEAKERS</h3>
+
+    <p>Calzado deportivo premium para hombre y mujer.</p>
+
+    <p>WhatsApp: 0988686204</p>
+
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
